@@ -35,15 +35,15 @@
 ### 今日熱門 Top 5
 
 <!-- TOP10_START -->
-**2026-11-30** • Rust 主導 • 共 46,872 ⭐（repo 累計）
+**2026-12-01** • Rust 主導 • 共 37,825 ⭐（repo 累計）
 
 | # | Repository | Language | Stars (repo 累計) |
 |---|------------|----------|-------|
-| 1 | [Marvisak/VIctory](https://github.com/Marvisak/VIctory) | ![Rust](https://img.shields.io/badge/-Rust-dea584?style=flat-square) | ⭐ 14,373 |
-| 2 | [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) | ![Rust](https://img.shields.io/badge/-Rust-dea584?style=flat-square) | ⭐ 9,196 |
-| 3 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 3,662 |
-| 4 | [ProjectLeonida/mandy](https://github.com/ProjectLeonida/mandy) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 3,524 |
-| 5 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | ⭐ 3,498 |
+| 1 | [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) | ![Rust](https://img.shields.io/badge/-Rust-dea584?style=flat-square) | ⭐ 11,050 |
+| 2 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | ![Assembly](https://img.shields.io/badge/-Assembly-8b8b8b?style=flat-square) | ⭐ 4,303 |
+| 3 | [Reukix/Reloc](https://github.com/Reukix/Reloc) | ![Swift](https://img.shields.io/badge/-Swift-F05138?style=flat-square) | ⭐ 4,275 |
+| 4 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | ⭐ 4,236 |
+| 5 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 3,383 |
 <!-- TOP10_END -->
 
 ---
