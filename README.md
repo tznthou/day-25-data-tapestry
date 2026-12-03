@@ -35,15 +35,15 @@
 ### 今日熱門 Top 5
 
 <!-- TOP10_START -->
-**2026-12-02** • Rust 主導 • 共 21,892 ⭐（repo 累計）
+**2026-12-04** • Rust 主導 • 共 21,437 ⭐（repo 累計）
 
 | # | Repository | Language | Stars (repo 累計) |
 |---|------------|----------|-------|
-| 1 | [QuixiAI/nvdriver](https://github.com/QuixiAI/nvdriver) | ![Rust](https://img.shields.io/badge/-Rust-dea584?style=flat-square) | ⭐ 5,011 |
-| 2 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 3,895 |
-| 3 | [readmet3xt-lab/foxhound](https://github.com/readmet3xt-lab/foxhound) | ![Rust](https://img.shields.io/badge/-Rust-dea584?style=flat-square) | ⭐ 3,095 |
-| 4 | [sol1560/Captae](https://github.com/sol1560/Captae) | ![Rust](https://img.shields.io/badge/-Rust-dea584?style=flat-square) | ⭐ 1,742 |
-| 5 | [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) | ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square) | ⭐ 1,687 |
+| 1 | [QuixiAI/nvdriver](https://github.com/QuixiAI/nvdriver) | ![Rust](https://img.shields.io/badge/-Rust-dea584?style=flat-square) | ⭐ 6,166 |
+| 2 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | ![Rust](https://img.shields.io/badge/-Rust-dea584?style=flat-square) | ⭐ 3,903 |
+| 3 | [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) | ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square) | ⭐ 2,003 |
+| 4 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | ![C++](https://img.shields.io/badge/-C%2B%2B-f34b7d?style=flat-square) | ⭐ 1,993 |
+| 5 | [lobomfz/VIctory-xmem](https://github.com/lobomfz/VIctory-xmem) | ![Rust](https://img.shields.io/badge/-Rust-dea584?style=flat-square) | ⭐ 1,763 |
 <!-- TOP10_END -->
 
 ---
