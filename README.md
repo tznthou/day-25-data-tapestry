@@ -35,15 +35,15 @@
 ### 今日熱門 Top 5
 
 <!-- TOP10_START -->
-**2026-12-04** • Rust 主導 • 共 21,437 ⭐（repo 累計）
+**2026-12-05** • Rust 主導 • 共 21,886 ⭐（repo 累計）
 
 | # | Repository | Language | Stars (repo 累計) |
 |---|------------|----------|-------|
-| 1 | [QuixiAI/nvdriver](https://github.com/QuixiAI/nvdriver) | ![Rust](https://img.shields.io/badge/-Rust-dea584?style=flat-square) | ⭐ 6,166 |
-| 2 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | ![Rust](https://img.shields.io/badge/-Rust-dea584?style=flat-square) | ⭐ 3,903 |
-| 3 | [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) | ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square) | ⭐ 2,003 |
-| 4 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | ![C++](https://img.shields.io/badge/-C%2B%2B-f34b7d?style=flat-square) | ⭐ 1,993 |
-| 5 | [lobomfz/VIctory-xmem](https://github.com/lobomfz/VIctory-xmem) | ![Rust](https://img.shields.io/badge/-Rust-dea584?style=flat-square) | ⭐ 1,763 |
+| 1 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | ![Rust](https://img.shields.io/badge/-Rust-dea584?style=flat-square) | ⭐ 7,625 |
+| 2 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | ![C++](https://img.shields.io/badge/-C%2B%2B-f34b7d?style=flat-square) | ⭐ 3,143 |
+| 3 | [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) | ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square) | ⭐ 2,288 |
+| 4 | [lobomfz/VIctory-xmem](https://github.com/lobomfz/VIctory-xmem) | ![Rust](https://img.shields.io/badge/-Rust-dea584?style=flat-square) | ⭐ 2,074 |
+| 5 | [luka0x12/Lyra](https://github.com/luka0x12/Lyra) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 1,365 |
 <!-- TOP10_END -->
 
 ---
