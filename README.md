@@ -35,15 +35,15 @@
 ### 今日熱門 Top 5
 
 <!-- TOP10_START -->
-**2026-12-06** • Rust 主導 • 共 23,614 ⭐（repo 累計）
+**2026-12-07** • Rust 主導 • 共 32,269 ⭐（repo 累計）
 
 | # | Repository | Language | Stars (repo 累計) |
 |---|------------|----------|-------|
-| 1 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | ![Rust](https://img.shields.io/badge/-Rust-dea584?style=flat-square) | ⭐ 9,625 |
-| 2 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | ![C++](https://img.shields.io/badge/-C%2B%2B-f34b7d?style=flat-square) | ⭐ 3,686 |
-| 3 | [luka0x12/Lyra](https://github.com/luka0x12/Lyra) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 1,634 |
-| 4 | [openai/mcpfs](https://github.com/openai/mcpfs) | ![Rust](https://img.shields.io/badge/-Rust-dea584?style=flat-square) | ⭐ 1,483 |
-| 5 | [gamingwithhomie/larp](https://github.com/gamingwithhomie/larp) | ![HLSL](https://img.shields.io/badge/-HLSL-8b8b8b?style=flat-square) | ⭐ 1,439 |
+| 1 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | ![Rust](https://img.shields.io/badge/-Rust-dea584?style=flat-square) | ⭐ 11,131 |
+| 2 | [gamingwithhomie/larp](https://github.com/gamingwithhomie/larp) | ![HLSL](https://img.shields.io/badge/-HLSL-8b8b8b?style=flat-square) | ⭐ 5,502 |
+| 3 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | ![C++](https://img.shields.io/badge/-C%2B%2B-f34b7d?style=flat-square) | ⭐ 4,394 |
+| 4 | [openai/mcpfs](https://github.com/openai/mcpfs) | ![Rust](https://img.shields.io/badge/-Rust-dea584?style=flat-square) | ⭐ 2,517 |
+| 5 | [luka0x12/Lyra](https://github.com/luka0x12/Lyra) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 1,710 |
 <!-- TOP10_END -->
 
 ---
