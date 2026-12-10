@@ -35,15 +35,15 @@
 ### 今日熱門 Top 5
 
 <!-- TOP10_START -->
-**2026-12-09** • JavaScript 主導 • 共 27,711 ⭐（repo 累計）
+**2026-12-10** • JavaScript 主導 • 共 38,507 ⭐（repo 累計）
 
 | # | Repository | Language | Stars (repo 累計) |
 |---|------------|----------|-------|
-| 1 | [larpcity/larp](https://github.com/larpcity/larp) | ![HLSL](https://img.shields.io/badge/-HLSL-8b8b8b?style=flat-square) | ⭐ 12,108 |
-| 2 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | ![JavaScript](https://img.shields.io/badge/-JavaScript-f1e05a?style=flat-square) | ⭐ 3,581 |
-| 3 | [MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV) | ![C++](https://img.shields.io/badge/-C%2B%2B-f34b7d?style=flat-square) | ⭐ 2,381 |
-| 4 | [xikhar/pixelcore](https://github.com/xikhar/pixelcore) | ![JavaScript](https://img.shields.io/badge/-JavaScript-f1e05a?style=flat-square) | ⭐ 1,961 |
-| 5 | [google-deepmind/formal-papers](https://github.com/google-deepmind/formal-papers) | ![Lean](https://img.shields.io/badge/-Lean-8b8b8b?style=flat-square) | ⭐ 1,409 |
+| 1 | [larpcity/larp](https://github.com/larpcity/larp) | ![HLSL](https://img.shields.io/badge/-HLSL-8b8b8b?style=flat-square) | ⭐ 14,557 |
+| 2 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | ![JavaScript](https://img.shields.io/badge/-JavaScript-f1e05a?style=flat-square) | ⭐ 5,118 |
+| 3 | [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 3,899 |
+| 4 | [MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV) | ![C++](https://img.shields.io/badge/-C%2B%2B-f34b7d?style=flat-square) | ⭐ 2,707 |
+| 5 | [Covex-Code/covex-neuron](https://github.com/Covex-Code/covex-neuron) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 2,480 |
 <!-- TOP10_END -->
 
 ---
