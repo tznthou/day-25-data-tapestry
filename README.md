@@ -35,15 +35,15 @@
 ### 今日熱門 Top 5
 
 <!-- TOP10_START -->
-**2026-12-13** • Python 主導 • 共 40,346 ⭐（repo 累計）
+**2026-12-14** • Python 主導 • 共 42,690 ⭐（repo 累計）
 
 | # | Repository | Language | Stars (repo 累計) |
 |---|------------|----------|-------|
-| 1 | [tiann/iDroid](https://github.com/tiann/iDroid) | ![C++](https://img.shields.io/badge/-C%2B%2B-f34b7d?style=flat-square) | ⭐ 10,446 |
-| 2 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 5,911 |
-| 3 | [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 4,467 |
-| 4 | [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 3,680 |
-| 5 | [QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG) | ![Unknown](https://img.shields.io/badge/-Unknown-8b8b8b?style=flat-square) | ⭐ 2,978 |
+| 1 | [tiann/iDroid](https://github.com/tiann/iDroid) | ![C++](https://img.shields.io/badge/-C%2B%2B-f34b7d?style=flat-square) | ⭐ 11,900 |
+| 2 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 6,369 |
+| 3 | [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 4,531 |
+| 4 | [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 3,814 |
+| 5 | [anshpay/simbox](https://github.com/anshpay/simbox) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 3,180 |
 <!-- TOP10_END -->
 
 ---
