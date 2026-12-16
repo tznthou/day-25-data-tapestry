@@ -35,15 +35,15 @@
 ### 今日熱門 Top 5
 
 <!-- TOP10_START -->
-**2026-12-15** • Python 主導 • 共 40,727 ⭐（repo 累計）
+**2026-12-16** • Python 主導 • 共 33,506 ⭐（repo 累計）
 
 | # | Repository | Language | Stars (repo 累計) |
 |---|------------|----------|-------|
-| 1 | [tiann/iDroid](https://github.com/tiann/iDroid) | ![C++](https://img.shields.io/badge/-C%2B%2B-f34b7d?style=flat-square) | ⭐ 13,579 |
-| 2 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 6,850 |
-| 3 | [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 3,942 |
-| 4 | [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square) | ⭐ 3,393 |
-| 5 | [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 2,910 |
+| 1 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 10,704 |
+| 2 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 7,045 |
+| 3 | [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 3,011 |
+| 4 | [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 2,780 |
+| 5 | [anomalyco/blood](https://github.com/anomalyco/blood) | ![Unknown](https://img.shields.io/badge/-Unknown-8b8b8b?style=flat-square) | ⭐ 2,137 |
 <!-- TOP10_END -->
 
 ---
