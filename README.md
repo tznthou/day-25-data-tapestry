@@ -35,15 +35,15 @@
 ### 今日熱門 Top 5
 
 <!-- TOP10_START -->
-**2026-12-18** • JavaScript 主導 • 共 46,601 ⭐（repo 累計）
+**2026-12-19** • JavaScript 主導 • 共 54,721 ⭐（repo 累計）
 
 | # | Repository | Language | Stars (repo 累計) |
 |---|------------|----------|-------|
-| 1 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 25,040 |
-| 2 | [saadkamal/opensky](https://github.com/saadkamal/opensky) | ![JavaScript](https://img.shields.io/badge/-JavaScript-f1e05a?style=flat-square) | ⭐ 4,627 |
-| 3 | [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 3,732 |
-| 4 | [anomalyco/blood](https://github.com/anomalyco/blood) | ![Unknown](https://img.shields.io/badge/-Unknown-8b8b8b?style=flat-square) | ⭐ 2,363 |
-| 5 | [lostfnm/hotd0g](https://github.com/lostfnm/hotd0g) | ![Objective-C](https://img.shields.io/badge/-Objective-C-8b8b8b?style=flat-square) | ⭐ 2,293 |
+| 1 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 30,118 |
+| 2 | [saadkamal/opensky](https://github.com/saadkamal/opensky) | ![JavaScript](https://img.shields.io/badge/-JavaScript-f1e05a?style=flat-square) | ⭐ 5,593 |
+| 3 | [anthropics/rattle](https://github.com/anthropics/rattle) | ![Rust](https://img.shields.io/badge/-Rust-dea584?style=flat-square) | ⭐ 4,772 |
+| 4 | [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | ![Rust](https://img.shields.io/badge/-Rust-dea584?style=flat-square) | ⭐ 3,143 |
+| 5 | [anomalyco/blood](https://github.com/anomalyco/blood) | ![Unknown](https://img.shields.io/badge/-Unknown-8b8b8b?style=flat-square) | ⭐ 2,465 |
 <!-- TOP10_END -->
 
 ---
