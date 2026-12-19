@@ -35,15 +35,15 @@
 ### 今日熱門 Top 5
 
 <!-- TOP10_START -->
-**2026-12-19** • JavaScript 主導 • 共 54,721 ⭐（repo 累計）
+**2026-12-20** • JavaScript 主導 • 共 78,263 ⭐（repo 累計）
 
 | # | Repository | Language | Stars (repo 累計) |
 |---|------------|----------|-------|
-| 1 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 30,118 |
-| 2 | [saadkamal/opensky](https://github.com/saadkamal/opensky) | ![JavaScript](https://img.shields.io/badge/-JavaScript-f1e05a?style=flat-square) | ⭐ 5,593 |
-| 3 | [anthropics/rattle](https://github.com/anthropics/rattle) | ![Rust](https://img.shields.io/badge/-Rust-dea584?style=flat-square) | ⭐ 4,772 |
-| 4 | [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | ![Rust](https://img.shields.io/badge/-Rust-dea584?style=flat-square) | ⭐ 3,143 |
-| 5 | [anomalyco/blood](https://github.com/anomalyco/blood) | ![Unknown](https://img.shields.io/badge/-Unknown-8b8b8b?style=flat-square) | ⭐ 2,465 |
+| 1 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 33,385 |
+| 2 | [anthropics/rattle](https://github.com/anthropics/rattle) | ![Rust](https://img.shields.io/badge/-Rust-dea584?style=flat-square) | ⭐ 19,544 |
+| 3 | [saadkamal/opensky](https://github.com/saadkamal/opensky) | ![JavaScript](https://img.shields.io/badge/-JavaScript-f1e05a?style=flat-square) | ⭐ 6,118 |
+| 4 | [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | ![C](https://img.shields.io/badge/-C-555555?style=flat-square) | ⭐ 4,827 |
+| 5 | [azakhary/humanoit](https://github.com/azakhary/humanoit) | ![JavaScript](https://img.shields.io/badge/-JavaScript-f1e05a?style=flat-square) | ⭐ 3,942 |
 <!-- TOP10_END -->
 
 ---
