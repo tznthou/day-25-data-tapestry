@@ -35,15 +35,15 @@
 ### 今日熱門 Top 5
 
 <!-- TOP10_START -->
-**2026-12-23** • Python 主導 • 共 81,836 ⭐（repo 累計）
+**2026-12-24** • Python 主導 • 共 82,919 ⭐（repo 累計）
 
 | # | Repository | Language | Stars (repo 累計) |
 |---|------------|----------|-------|
-| 1 | [anthropics/rattle](https://github.com/anthropics/rattle) | ![Rust](https://img.shields.io/badge/-Rust-dea584?style=flat-square) | ⭐ 31,395 |
-| 2 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | ![Unknown](https://img.shields.io/badge/-Unknown-8b8b8b?style=flat-square) | ⭐ 21,806 |
-| 3 | [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | ![C](https://img.shields.io/badge/-C-555555?style=flat-square) | ⭐ 10,511 |
-| 4 | [GuangYiDing/OPPO-Pad-Mini-macOS-Release](https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release) | ![C++](https://img.shields.io/badge/-C%2B%2B-f34b7d?style=flat-square) | ⭐ 3,274 |
-| 5 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 3,026 |
+| 1 | [anthropics/rattle](https://github.com/anthropics/rattle) | ![Rust](https://img.shields.io/badge/-Rust-dea584?style=flat-square) | ⭐ 32,335 |
+| 2 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | ![Unknown](https://img.shields.io/badge/-Unknown-8b8b8b?style=flat-square) | ⭐ 23,380 |
+| 3 | [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | ![C](https://img.shields.io/badge/-C-555555?style=flat-square) | ⭐ 10,994 |
+| 4 | [21ar/open-ui](https://github.com/21ar/open-ui) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 3,514 |
+| 5 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 3,438 |
 <!-- TOP10_END -->
 
 ---
