@@ -35,15 +35,15 @@
 ### 今日熱門 Top 5
 
 <!-- TOP10_START -->
-**2026-12-24** • Python 主導 • 共 82,919 ⭐（repo 累計）
+**2026-12-25** • Python 主導 • 共 46,100 ⭐（repo 累計）
 
 | # | Repository | Language | Stars (repo 累計) |
 |---|------------|----------|-------|
-| 1 | [anthropics/rattle](https://github.com/anthropics/rattle) | ![Rust](https://img.shields.io/badge/-Rust-dea584?style=flat-square) | ⭐ 32,335 |
-| 2 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | ![Unknown](https://img.shields.io/badge/-Unknown-8b8b8b?style=flat-square) | ⭐ 23,380 |
-| 3 | [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | ![C](https://img.shields.io/badge/-C-555555?style=flat-square) | ⭐ 10,994 |
-| 4 | [21ar/open-ui](https://github.com/21ar/open-ui) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 3,514 |
-| 5 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 3,438 |
+| 1 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | ![Unknown](https://img.shields.io/badge/-Unknown-8b8b8b?style=flat-square) | ⭐ 24,048 |
+| 2 | [21ar/open-ui](https://github.com/21ar/open-ui) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 4,158 |
+| 3 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 3,805 |
+| 4 | [PycKamil/skyfall](https://github.com/PycKamil/skyfall) | ![Swift](https://img.shields.io/badge/-Swift-F05138?style=flat-square) | ⭐ 2,607 |
+| 5 | [Taichu-AI/ZDTaichu5.1-4B](https://github.com/Taichu-AI/ZDTaichu5.1-4B) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 2,517 |
 <!-- TOP10_END -->
 
 ---
