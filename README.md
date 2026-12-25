@@ -35,15 +35,15 @@
 ### 今日熱門 Top 5
 
 <!-- TOP10_START -->
-**2026-12-25** • Python 主導 • 共 46,100 ⭐（repo 累計）
+**2026-12-26** • Python 主導 • 共 48,732 ⭐（repo 累計）
 
 | # | Repository | Language | Stars (repo 累計) |
 |---|------------|----------|-------|
-| 1 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | ![Unknown](https://img.shields.io/badge/-Unknown-8b8b8b?style=flat-square) | ⭐ 24,048 |
-| 2 | [21ar/open-ui](https://github.com/21ar/open-ui) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 4,158 |
-| 3 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 3,805 |
-| 4 | [PycKamil/skyfall](https://github.com/PycKamil/skyfall) | ![Swift](https://img.shields.io/badge/-Swift-F05138?style=flat-square) | ⭐ 2,607 |
-| 5 | [Taichu-AI/ZDTaichu5.1-4B](https://github.com/Taichu-AI/ZDTaichu5.1-4B) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 2,517 |
+| 1 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | ![Unknown](https://img.shields.io/badge/-Unknown-8b8b8b?style=flat-square) | ⭐ 24,668 |
+| 2 | [yetone/alma](https://github.com/yetone/alma) | ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square) | ⭐ 4,715 |
+| 3 | [21ar/open-ui](https://github.com/21ar/open-ui) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 4,566 |
+| 4 | [PycKamil/skyfall](https://github.com/PycKamil/skyfall) | ![Swift](https://img.shields.io/badge/-Swift-F05138?style=flat-square) | ⭐ 2,900 |
+| 5 | [cvhris144/uncensored-ai-photo-video-generators](https://github.com/cvhris144/uncensored-ai-photo-video-generators) | ![Unknown](https://img.shields.io/badge/-Unknown-8b8b8b?style=flat-square) | ⭐ 2,536 |
 <!-- TOP10_END -->
 
 ---
