@@ -35,15 +35,15 @@
 ### 今日熱門 Top 5
 
 <!-- TOP10_START -->
-**2026-12-26** • Python 主導 • 共 48,732 ⭐（repo 累計）
+**2026-12-27** • Python 主導 • 共 28,379 ⭐（repo 累計）
 
 | # | Repository | Language | Stars (repo 累計) |
 |---|------------|----------|-------|
-| 1 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | ![Unknown](https://img.shields.io/badge/-Unknown-8b8b8b?style=flat-square) | ⭐ 24,668 |
-| 2 | [yetone/alma](https://github.com/yetone/alma) | ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square) | ⭐ 4,715 |
-| 3 | [21ar/open-ui](https://github.com/21ar/open-ui) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 4,566 |
-| 4 | [PycKamil/skyfall](https://github.com/PycKamil/skyfall) | ![Swift](https://img.shields.io/badge/-Swift-F05138?style=flat-square) | ⭐ 2,900 |
-| 5 | [cvhris144/uncensored-ai-photo-video-generators](https://github.com/cvhris144/uncensored-ai-photo-video-generators) | ![Unknown](https://img.shields.io/badge/-Unknown-8b8b8b?style=flat-square) | ⭐ 2,536 |
+| 1 | [yetone/alma](https://github.com/yetone/alma) | ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square) | ⭐ 6,103 |
+| 2 | [fursonek/smooth](https://github.com/fursonek/smooth) | ![Rust](https://img.shields.io/badge/-Rust-dea584?style=flat-square) | ⭐ 5,801 |
+| 3 | [21ar/open-ui](https://github.com/21ar/open-ui) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 4,932 |
+| 4 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | ![C](https://img.shields.io/badge/-C-555555?style=flat-square) | ⭐ 2,520 |
+| 5 | [arezoumarita2-spec/ai-image-video-generators-no-filter](https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter) | ![Unknown](https://img.shields.io/badge/-Unknown-8b8b8b?style=flat-square) | ⭐ 1,895 |
 <!-- TOP10_END -->
 
 ---
