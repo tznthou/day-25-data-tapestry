@@ -35,15 +35,15 @@
 ### 今日熱門 Top 5
 
 <!-- TOP10_START -->
-**2026-12-29** • JavaScript 主導 • 共 40,601 ⭐（repo 累計）
+**2026-12-30** • JavaScript 主導 • 共 45,309 ⭐（repo 累計）
 
 | # | Repository | Language | Stars (repo 累計) |
 |---|------------|----------|-------|
-| 1 | [fursonek/smooth](https://github.com/fursonek/smooth) | ![Rust](https://img.shields.io/badge/-Rust-dea584?style=flat-square) | ⭐ 10,621 |
-| 2 | [yetone/alma](https://github.com/yetone/alma) | ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square) | ⭐ 7,672 |
-| 3 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | ![C](https://img.shields.io/badge/-C-555555?style=flat-square) | ⭐ 5,892 |
-| 4 | [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | ![JavaScript](https://img.shields.io/badge/-JavaScript-f1e05a?style=flat-square) | ⭐ 4,256 |
-| 5 | [User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator) | ![Unknown](https://img.shields.io/badge/-Unknown-8b8b8b?style=flat-square) | ⭐ 2,613 |
+| 1 | [fursonek/smooth](https://github.com/fursonek/smooth) | ![Rust](https://img.shields.io/badge/-Rust-dea584?style=flat-square) | ⭐ 11,956 |
+| 2 | [yetone/alma](https://github.com/yetone/alma) | ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square) | ⭐ 8,027 |
+| 3 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | ![C](https://img.shields.io/badge/-C-555555?style=flat-square) | ⭐ 6,785 |
+| 4 | [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | ![JavaScript](https://img.shields.io/badge/-JavaScript-f1e05a?style=flat-square) | ⭐ 4,905 |
+| 5 | [LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC) | ![JavaScript](https://img.shields.io/badge/-JavaScript-f1e05a?style=flat-square) | ⭐ 3,083 |
 <!-- TOP10_END -->
 
 ---
