@@ -35,15 +35,15 @@
 ### 今日熱門 Top 5
 
 <!-- TOP10_START -->
-**2026-12-31** • Rust 主導 • 共 50,658 ⭐（repo 累計）
+**2027-01-01** • C++ 主導 • 共 39,032 ⭐（repo 累計）
 
 | # | Repository | Language | Stars (repo 累計) |
 |---|------------|----------|-------|
-| 1 | [fursonek/smooth](https://github.com/fursonek/smooth) | ![Rust](https://img.shields.io/badge/-Rust-dea584?style=flat-square) | ⭐ 13,121 |
-| 2 | [yetone/alma](https://github.com/yetone/alma) | ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square) | ⭐ 8,262 |
-| 3 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | ![C](https://img.shields.io/badge/-C-555555?style=flat-square) | ⭐ 7,652 |
-| 4 | [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | ![JavaScript](https://img.shields.io/badge/-JavaScript-f1e05a?style=flat-square) | ⭐ 5,477 |
-| 5 | [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | ![Rust](https://img.shields.io/badge/-Rust-dea584?style=flat-square) | ⭐ 3,580 |
+| 1 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | ![C](https://img.shields.io/badge/-C-555555?style=flat-square) | ⭐ 8,436 |
+| 2 | [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | ![JavaScript](https://img.shields.io/badge/-JavaScript-f1e05a?style=flat-square) | ⭐ 5,878 |
+| 3 | [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | ![Rust](https://img.shields.io/badge/-Rust-dea584?style=flat-square) | ⭐ 4,328 |
+| 4 | [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | ![C++](https://img.shields.io/badge/-C%2B%2B-f34b7d?style=flat-square) | ⭐ 4,242 |
+| 5 | [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 3,739 |
 <!-- TOP10_END -->
 
 ---
