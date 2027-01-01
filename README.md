@@ -35,15 +35,15 @@
 ### 今日熱門 Top 5
 
 <!-- TOP10_START -->
-**2027-01-01** • C++ 主導 • 共 39,032 ⭐（repo 累計）
+**2027-01-02** • C++ 主導 • 共 32,699 ⭐（repo 累計）
 
 | # | Repository | Language | Stars (repo 累計) |
 |---|------------|----------|-------|
-| 1 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | ![C](https://img.shields.io/badge/-C-555555?style=flat-square) | ⭐ 8,436 |
-| 2 | [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | ![JavaScript](https://img.shields.io/badge/-JavaScript-f1e05a?style=flat-square) | ⭐ 5,878 |
-| 3 | [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | ![Rust](https://img.shields.io/badge/-Rust-dea584?style=flat-square) | ⭐ 4,328 |
-| 4 | [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | ![C++](https://img.shields.io/badge/-C%2B%2B-f34b7d?style=flat-square) | ⭐ 4,242 |
-| 5 | [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 3,739 |
+| 1 | [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | ![Rust](https://img.shields.io/badge/-Rust-dea584?style=flat-square) | ⭐ 5,266 |
+| 2 | [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | ![C++](https://img.shields.io/badge/-C%2B%2B-f34b7d?style=flat-square) | ⭐ 5,166 |
+| 3 | [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) | ![Python](https://img.shields.io/badge/-Python-3572A5?style=flat-square) | ⭐ 5,154 |
+| 4 | [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony) | ![Kotlin](https://img.shields.io/badge/-Kotlin-A97BFF?style=flat-square) | ⭐ 3,619 |
+| 5 | [constantterm/gln](https://github.com/constantterm/gln) | ![Lean](https://img.shields.io/badge/-Lean-8b8b8b?style=flat-square) | ⭐ 3,132 |
 <!-- TOP10_END -->
 
 ---
